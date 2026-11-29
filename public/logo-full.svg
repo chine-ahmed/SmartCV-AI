@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1408 768" width="1408" height="768">
+  <defs>
+    <linearGradient id="backdrop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#172333" />
+      <stop offset="1" stop-color="#20224f" />
+    </linearGradient>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4034d5" />
+      <stop offset="1" stop-color="#2927ad" />
+    </linearGradient>
+    <linearGradient id="spark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#42e9a5" />
+      <stop offset="1" stop-color="#30d8c2" />
+    </linearGradient>
+  </defs>
+  <rect width="1408" height="768" fill="url(#backdrop)" />
+  <g transform="translate(448 128) scale(1)">
+    <rect width="512" height="512" fill="url(#tile)" />
+    <path
+      d="M256 66 280 222 365 147 291 232 446 256 291 280 365 365 280 290 256 446 232 290 147 365 221 280 66 256 221 232 147 147 232 222Z"
+      fill="none"
+      stroke="url(#spark)"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="18"
+    />
+  </g>
+</svg>

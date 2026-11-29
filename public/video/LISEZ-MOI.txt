@@ -1,0 +1,10 @@
+PLACEZ VOTRE VIDÉO ICI
+======================
+
+Nom du fichier attendu :  promo.mp4
+Chemin complet         :  public/video/promo.mp4
+
+Format conseillé : MP4 (H.264 + AAC), 1920x1080 ou 1280x720, idéalement < 50 Mo.
+
+La vidéo est lue automatiquement sur la page /promo/ du site.
+Tant que le fichier est absent, le site affiche une version animée du spot publicitaire.
